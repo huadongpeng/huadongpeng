@@ -19,6 +19,17 @@ Enterprise Software Delivery · Backend Architecture · AI Application Engineeri
 
 ---
 
+### ✍️ Selected Technical Writing / 精选工程与 AI 长文（[hdop家](https://www.huadongpeng.com/)）
+
+- [零额外API月费，我怎么把公众号小红书视频号接成半自动流水线](https://www.huadongpeng.com/posts/semi-auto-media-pipeline/) — AI 工程与多端自动化流水线实录
+- [从免费配音到Google复刻原声：我实测了四条语音合成路线](https://www.huadongpeng.com/posts/voice-synthesis-four-routes/) — 本地与云端 TTS 路线实测对比
+- [黄仁勋11天风波热度散了，但CUDA和程序员的账才刚算清](https://www.huadongpeng.com/posts/cuda-moat/) — 算力护城河与工程分层分析
+- [连着熬废两个AI试点后，研发群安静下来，是因为心力烧穿了](https://www.huadongpeng.com/posts/ai-pilot-learned-helplessness/) — 企业 AI 落地与研发管理复盘
+- [写了十年高可用架构，却把自己活成了单点故障](https://www.huadongpeng.com/posts/tech-single-point-risk/) — 系统高可用与个人交付风险反思
+- → Browse more in **[AI 工程](https://www.huadongpeng.com/categories/ai-engineering/)** · **[系统与研发](https://www.huadongpeng.com/categories/systems-career/)** · **[全部文章](https://www.huadongpeng.com/articles/)**
+
+---
+
 ### 🛠️ Tech Stack / 技术栈
 
 | Area / 领域 | Technologies / 技术 |
@@ -40,7 +51,7 @@ Enterprise Software Delivery · Backend Architecture · AI Application Engineeri
 
 ### 📫 Contact / 联系我
 
-- 🌐 **Website / 个人网站**：[www.huadongpeng.com](https://www.huadongpeng.com) ([English](https://www.huadongpeng.com/en))
+- 🌐 **Website / 个人网站**：[hdop家 · www.huadongpeng.com](https://www.huadongpeng.com/) · [Articles / 全部文章](https://www.huadongpeng.com/articles/) · [RSS](https://www.huadongpeng.com/rss.xml)
 - 💼 **LinkedIn**：[linkedin.com/in/easton-hua](https://www.linkedin.com/in/easton-hua/)
 - 📧 **Email**：`hdop1993@gmail.com`
 - 💬 **WeChat / 微信**：`hdop1994`（备注来意 / Please note purpose）
